@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jQuery Selectors</title>
+
+  
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        .powieksz { font-size: 24px; }
+    </style>
+
+    <script>
+        $(document).ready(function() {
+
+   
+            $("p").css("color", "blue");
+
+           
+            $("#pierwszy").css("color", "red");
+
+          
+            $(".powieksz").css("font-size", "24px");
+
+        });
+    </script>
+
+</head>
+<body>
+
+    <h1 id="pierwszy">To jest nagłówek H1</h1>
+    <h2 class="powieksz">To jest nagłówek H2</h2>
+
+    <p class="powieksz">Pierwszy akapit</p>
+    <p>Drugi akapit</p>
+    <p>Trzeci akapit</p>
+
+    <ul>
+        <li class="powieksz">Element listy 1</li>
+        <li>Element listy 2</li>
+        <li>Element listy 3</li>
+    </ul>
+
+</body>
+</html>
